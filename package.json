@@ -1,0 +1,33 @@
+{
+  "name": "first_project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/main.js",
+  "scripts": {
+    "start": "nest start",
+    "start:dev": "nest start --watch",
+    "build": "nest build"
+  },
+  "dependencies": {
+    "@nestjs/common": "^7.5.5",
+    "@nestjs/core": "^7.6.18",
+    "@nestjs/mapped-types": "*",
+    "@nestjs/platform-express": "^7.6.18",
+    "@prisma/client": "^6.17.1",
+    "class-transformer": "^0.5.1",
+    "class-validator": "^0.14.2",
+    "reflect-metadata": "^0.1.13",
+    "rxjs": "^7.8.1"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "^11.0.10",
+    "@nestjs/schematics": "^10.0.0",
+    "@nestjs/testing": "^7.6.18",
+    "@types/jest": "^30.0.0",
+    "@types/mocha": "^10.0.10",
+    "jest": "^30.2.0",
+    "prisma": "^6.17.1",
+    "ts-jest": "^29.4.5",
+    "typescript": "^5.4.0"
+  }
+}
